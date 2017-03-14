@@ -1,6 +1,6 @@
 
 
-The **[WatchDog]** attribute is used to define the global rules of recording video for all tests in a specific class marked with the [TestFixture] attribute, therefore it can be applied on the class level only. This attribute and its settings can be overridden by the **[Video]** attribute on a test method level (if necessary).
+The **[WatchDog]** attribute is used to define the global rules of recording video for all tests in a specific class marked with the [TestFixture] Nunit attribute, therefore it can be applied on the class level only. This attribute and its settings can be overridden by the **[Video]** attribute on a test method level (if necessary).
 
 The **[WatchDog]** attribute has the only one mandatory ***Mode*** property which defines a video saving mode for all tests in a class. There are two possible values for this property: `AllTests` (video for all tests in a class will be recorded and saved) or `FailedTestsOnly` (recorded video will be saved for failed tests only). Here are the examples of the attribute usage:
 
