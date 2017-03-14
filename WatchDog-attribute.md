@@ -25,4 +25,4 @@ public class MyAnotherClass
 
 See the [UsageAllClassLevelExamples](https://github.com/endless-qa/nunit-test-video-recorder/blob/master/NunitVideoRecorder/NunitVideoRecorderExamples/UsageAllClassLevelExamples.cs) file for more examples of the **[WatchDog]** attribute usage.
 
-P.S. As mentioned above, the [WatchDog] attribute settings can be also overridden for specific tests. Check the [UsageFailedClassLevelExamples](https://github.com/endless-qa/nunit-test-video-recorder/blob/master/NunitVideoRecorder/NunitVideoRecorderExamples/UsageFailedClassLevelExamples.cs) file for more examples of co-existing attributes in one class.
+P.S. As mentioned above, the **[WatchDog]** attribute settings can be also overridden for specific tests. Check the [UsageFailedClassLevelExamples](https://github.com/endless-qa/nunit-test-video-recorder/blob/master/NunitVideoRecorder/NunitVideoRecorderExamples/UsageFailedClassLevelExamples.cs) file for more examples of co-existing attributes in one class.
