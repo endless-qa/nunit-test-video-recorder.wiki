@@ -1,4 +1,4 @@
-The **[Video]** attribute is used to trigger recording video for a single Nunit test, therefore it can be applied on the test method level only. This attribute and its settings have priority over the **[WatchDog]** attribute and its settings applied on the class level.
+The **[Video]** attribute is used to trigger recording video for a single test marked with the [Test] Nunit attribute, therefore it can be applied on the test method level only. This attribute and its settings have priority over the **[WatchDog]** attribute and its settings applied on the class level.
 
 The simplest usage of the [Video] attribute is shown below:
 
