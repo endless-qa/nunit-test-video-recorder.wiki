@@ -22,11 +22,11 @@ namespace NunitVideoRecorderExamples
 {
     [WatchDog(SaveInClass.FailedTestsOnly)]
     [TestFixture]
-    public class MyExampleTest()
+    public class MyTestClass()
     {
         [Test]
         [Video(Name = "Very important test", Mode = SaveMe.Always)]
-        public void FailedButRecordedTest()
+        public void MyTest()
         {
             // your code here
         }
